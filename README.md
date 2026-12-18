@@ -130,6 +130,8 @@ Contributions, issues, and feature requests are welcome.
 4. Push to the branch (git push origin feature/your-feature-name).
 5. Open a Pull Request.
 
-License
 
-This project is open-source and available under the MIT License.
+
+## License
+
+This project is open-source and available under the [MIT License](https://github.com/mmesomasaint/SnipFeet/blob/main/LICENSE)
